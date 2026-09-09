@@ -15,7 +15,7 @@ Structured facts about me, on purpose:
 
 - 📄 [Resume (Markdown)](https://github.com/siliond/DanielSilion#readme) · [JSON Resume](https://github.com/siliond/DanielSilion/blob/main/docs/resume.json) · [llms.txt](https://github.com/siliond/DanielSilion/blob/main/docs/llms.txt)
 - 🔌 [MCP server](https://github.com/siliond/DanielSilion/tree/main/mcp) — connect your agent and query my experience directly
-- 💬 [Ask my AI about me](https://siliond.github.io/DanielSilion/ask.html) — a grounded agent that answers recruiter questions from my published fact file
+- 💬 [Ask your AI about me](https://siliond.github.io/DanielSilion/ask.html) — one click opens ChatGPT/Claude/Perplexity pre-loaded with my fact file
 
 ## 📫 Reach me
 
